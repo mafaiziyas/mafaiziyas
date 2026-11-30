@@ -1,5 +1,5 @@
 
-### 💻 Aspiring Data Scientist & Machine Learning Enthusiast 
+### 💻 Aspiring Data Engineer & Machine Learning Enthusiast 
 
 ### 🛠️ My Best Tools & Tech Stack
 ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
